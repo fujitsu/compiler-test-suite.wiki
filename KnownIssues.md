@@ -2,6 +2,7 @@
 
 There are some known issues in the Fujitsu Compiler Test Suite. Please see the linked issue pages for details.
 
+- [Cannot be compiled or executed correctly by any existing version of Flang](https://github.com/fujitsu/compiler-test-suite/issues/22)
 - [Unexpected error caused by parallel file read/write](https://github.com/fujitsu/compiler-test-suite/issues/2)
 - [Implementation-defined/unspecified/undefined behavior](https://github.com/fujitsu/compiler-test-suite/issues/3)
 - [Compilation with fast-math flags](https://github.com/fujitsu/compiler-test-suite/issues/4)
